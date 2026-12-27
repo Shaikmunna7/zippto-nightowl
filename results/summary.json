@@ -1,0 +1,83 @@
+{
+  "quality": {
+    "raw_rows": 340249,
+    "duplicate_rows": 3702,
+    "exact_raw_duplicates": 1133,
+    "unique_rows": 336547,
+    "raw_utc_rows": 102224,
+    "unique_utc_rows": 101137,
+    "raw_city_alias_rows": 102359,
+    "unique_city_alias_rows": 101238,
+    "raw_test_rows": 917,
+    "unique_test_rows": 900,
+    "production_rows": 335647,
+    "refund_rows": 10005,
+    "cancelled_rows": 8661,
+    "delivered_rows": 316981,
+    "unmatched_refund_rows": 0,
+    "enabled_stores": 16,
+    "store_nights": 896,
+    "zero_order_store_nights": 0,
+    "total_night_fixed_cost": 2060800.0,
+    "raw_null_promo": 280899,
+    "raw_null_delivered_minutes": 18921,
+    "delivered_null_minutes": 0
+  },
+  "answers": {
+    "1": 316981,
+    "2": {
+      "Bengaluru": 32123771.74,
+      "Mumbai": 29164027.49,
+      "Gurugram": 17017372.66,
+      "Hyderabad": 16815852.52
+    },
+    "3": 16.890390615106547,
+    "4": {
+      "Day": 575.3007707278558,
+      "Night": 475.07597246361996
+    },
+    "5": {
+      "Day": 66.58401612378188,
+      "Night": 80.31216985311659
+    },
+    "6": {
+      "Day": 97.17427785265578,
+      "Night": -21.521774515216578
+    },
+    "7": {
+      "city": "Hyderabad",
+      "cm_per_order": -52.14308919185932
+    },
+    "8": 85.71587867975022,
+    "9": {
+      "Day": 1.8103980846462955,
+      "Night": 2.718752410706824
+    },
+    "10": 3702,
+    "11": 102224,
+    "12": {
+      "orders_per_user": {
+        "control": 0.6501291742416994,
+        "free_delivery": 0.74670584889563
+      },
+      "lift_pct": 14.854997818945147
+    }
+  },
+  "balance": {
+    "free_delivery_users": 21098,
+    "control_users": 20902,
+    "srm_p": 0.33887923920748797,
+    "city_balance_p": 0.4924894781041237,
+    "pre_orders_free": 3.40757417764717,
+    "pre_orders_control": 3.4141230504257964,
+    "pre_orders_p": 0.8256813902954211,
+    "pre_orders_smd": -0.002149467801319628,
+    "late_minus_early_diff": -0.047684181312647,
+    "late_minus_early_ci_low": -0.06370583809063267,
+    "late_minus_early_ci_high": -0.03166252453466133,
+    "late_minus_early_p": 5.46836017148237e-09
+  },
+  "since_launch_orders": 173726,
+  "night_orders": 29343,
+  "day_orders": 144383
+}
